@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "John",
+    "age": 30,
+    "email": "john@gmail.com"
+  },
+  {
+    "id": 2,
+    "name": "Jane",
+    "age": 25,
+    "email": "Jane@gmail.com"
+  },
+  {
+    "id": 3,
+    "name": "Bob",
+    "age": 35,
+    "email": "Bob@gmail.com"
+  },
+  {
+    "id": 4,
+    "name": "Alice",
+    "age": 28,
+    "email": "Alice@gmail.com"
+  },
+  {
+    "id": 5,
+    "name": "Charlie",
+    "age": 32,
+    "email": "Charlie@gmail.com"
+  },
+  {
+    "id": 6,
+    "name": "Eve",
+    "age": 27,
+    "email": "Eve@gmail.com"
+  },
+  {
+    "id": 7,
+    "name": "David",
+    "age": 31,
+    "email": "David@gmail.com"
+  },
+  {
+    "id": 8,
+    "name": "Ahmed",
+    "age": 40,
+    "email": "Ahmed@gmail.com"
+  },
+  {
+    "id": 9,
+    "name": "Ali",
+    "age": 20,
+    "email": "ali@gmail.com"
+  }
+]
